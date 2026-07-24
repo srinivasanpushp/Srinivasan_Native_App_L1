@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Retail Sales Intelligence Dashboard",
+  "description": "A comprehensive retail sales analytics dashboard featuring KPI tracking, region and store performance, category metrics, stockout risk monitoring, file upload, and automated business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
